@@ -1,6 +1,6 @@
 // Recursive approach
 class Solution {
-    public int ninjaTraining(int[][] matrix) {
+    public int ninja-tranning(int[][] matrix) {
         int n = matrix.length;
         if(n==0)return 0;
         return f(n-1,3,matrix);

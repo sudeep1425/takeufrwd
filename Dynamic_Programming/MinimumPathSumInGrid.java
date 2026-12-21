@@ -1,6 +1,6 @@
 package Dynamic_Programming;
 
-public class MaximumFallingPathSum {
+public class MinimumPathSumInGrid {
         // Recursive Approach
     // Time Complexity - O(n*(3^m))
     // Space Complexity - O(m)
