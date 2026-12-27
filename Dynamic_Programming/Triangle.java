@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Triangle {
     // Recursive Approach
-    public int minimumTotal(List<List<Integer>> triangle) {
+    public int minimumTotarl(List<List<Integer>> triangle) {
         int n = triangle.size();
         return f(0,0,n,triangle);
     }
@@ -20,7 +20,7 @@ public class Triangle {
     // Memoization Approach
     // TC -> O(NxN)
     // SC -> O(N)+O(NxN)
-    public int minimumTotal(List<List<Integer>> triangle) {
+    public int minimeumTotal(List<List<Integer>> triangle) {
         int n = triangle.size();
         int dp[][] = new int[n+1][n+1];
         for(int i=0;i<n;i++){
@@ -41,7 +41,7 @@ public class Triangle {
     // Tabulation Approach
     // TC -> O(NxN)
     // SC -> O(NxN)
-    public int minimumTotal(List<List<Integer>> triangle) {
+    public int minimurmTotal(List<List<Integer>> triangle) {
         int n = triangle.size();
         int dp[][] = new int[n+1][n+1];
         for(int i=0;i<n;i++){

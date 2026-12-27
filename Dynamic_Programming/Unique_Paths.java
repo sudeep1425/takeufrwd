@@ -1,7 +1,7 @@
 //leetcode 62. Unique Paths
 
 //   Recursive
-TC -> 
+// TC -> 
 class Solution {
     public int uniquePaths(int m, int n) {
         return f(m-1,n-1);
@@ -17,8 +17,8 @@ class Solution {
 
 
 // memoization
-TC -> O(MxN)
-SC -> O((M+1)x(N+1))
+// TC -> O(MxN)
+// SC -> O((M+1)x(N+1))
 class Solution {
     int[][] dp = new int[m+1][n+1];
     public int f(int m,int n){
@@ -34,9 +34,8 @@ class Solution {
 
 
 // tabulation
-TC -> O(MxN)
-SC -> O((M+1)x(N+1))
-class Solution {
+// TC -> O(MxN)
+// SC -> O((M+1)x(N+1))
     public int f(int m,int n){
         int[][] dp = new int[m+1][n+1];
         dp[0][0] = 1;
@@ -47,13 +46,10 @@ class Solution {
         }
         return dp[m-1][n-1];
     }
-}
-
 
 // tabulation
 TC -> O(MxN)
 SC -> O((M+1)x(N+1))
-class Solution {
     public int f(int m,int n){
         int[] dp = new int[n+1];
         
@@ -75,7 +71,7 @@ class Solution {
         }
         return dp[m-1][n-1];
     }
-}
+
 
 
 
@@ -83,7 +79,6 @@ class Solution {
 // Unique Path -ii
 // the block contain the stones
 // there will the blocked blocks
-class Solution {
     public int uniquePathsWithObstacles(int[][] obstacleGrid) {
         int m = obstacleGrid.length,n = obstacleGrid[0].length;
         int[] dp = new int[n+1];
@@ -112,4 +107,3 @@ class Solution {
         }
         return dp[n-1];
     }
-}
